@@ -1,0 +1,12 @@
+# Sound generation continuation files and superseded audio takes.
+audio/*.dat
+audio/music-*.wav
+!audio/music-30s-9d641a0e5f26.wav
+audio/drum-spin.wav
+audio/gate-drum-loud.wav
+
+# Local editor and operating-system files.
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

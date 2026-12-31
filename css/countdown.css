@@ -1,0 +1,13 @@
+@font-face{font-family:BeVietnam;src:url('../fonts/BeVietnamPro-Regular.woff2')}
+.festival-controls .language-switch,.festival-controls .games-launch{display:none}
+.word-fireworks{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none}
+.showing-word-fireworks .fireworks{opacity:.25}
+.stage-pavilion .ceremony-greeting{display:none}
+.wall-countdown{position:absolute;top:69%;left:50%;width:46%;transform:translate(-50%,-50%);text-align:center;color:#ffe5a4;opacity:0;transition:opacity 1.1s ease;pointer-events:none;font-family:BeVietnam,sans-serif;text-shadow:0 1px 2px #520900,0 0 8px #ffaf3a8a;container-type:inline-size}
+.wall-countdown[hidden]{display:none}.wall-countdown.visible{opacity:1}
+.wall-countdown p{margin:0}.wall-label{font-size:5.4cqw;line-height:1.2}.wall-year{font-family:var(--serif);font-style:italic;font-size:9cqw;line-height:1.1;margin:1cqw 0 4cqw!important}
+.wall-clock{display:flex;align-items:flex-start;justify-content:center;gap:2cqw;font-variant-numeric:tabular-nums}.wall-clock span{min-width:19cqw}.wall-clock strong{display:block;font-family:var(--serif);font-weight:600;font-size:13cqw;line-height:.9}.wall-clock small{display:block;font-size:4.3cqw;line-height:1.5}.wall-clock b{font-size:8cqw;line-height:1;font-weight:400}.wall-date{font-size:4.5cqw;margin-top:3cqw!important}.wall-message{font-size:4.5cqw}
+.wall-countdown .wall-wish{font-family:var(--serif);font-style:italic;font-size:6cqw;line-height:1.15;margin-top:2cqw;color:#ffe8ab}
+.replay-journey{position:fixed;z-index:60;right:max(14px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));border:1px solid #edbe70;border-radius:999px;background:#74150fe6;color:#ffe9b6;padding:9px 14px;font:600 12px BeVietnam,sans-serif;cursor:pointer;box-shadow:0 3px 10px #17020680}.replay-journey:focus-visible{outline:2px solid #fff2c1;outline-offset:3px}
+@media(max-width:700px){.wall-countdown{top:71%;width:46%}}
+@media(max-width:700px) and (max-aspect-ratio:4/5){.wall-countdown{top:69%}}
